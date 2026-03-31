@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.individualresturant.HelloController">
+   <left>
+      <AnchorPane prefHeight="200.0" prefWidth="295.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="20.0" layoutY="24.0" text="DINNER">
+               <font>
+                  <Font name="System Bold Italic" size="13.0" />
+               </font>
+            </Label>
+            <Label layoutX="21.0" layoutY="164.0" text="DRINKS">
+               <font>
+                  <Font name="System Bold Italic" size="13.0" />
+               </font>
+            </Label>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" height="111.0" layoutX="18.0" layoutY="43.0" opacity="0.09" stroke="BLACK" strokeType="INSIDE" width="260.0" />
+            <Rectangle arcHeight="5.0" arcWidth="5.0" height="111.0" layoutX="18.0" layoutY="184.0" opacity="0.09" stroke="BLACK" strokeType="INSIDE" width="260.0" />
+            <RadioButton fx:id="rbBeef" layoutX="26.0" layoutY="51.0" mnemonicParsing="false" onAction="#calrbBeef" text="Rice and Beef (M26.50)" />
+            <RadioButton fx:id="rbChicken" layoutX="28.0" layoutY="90.0" mnemonicParsing="false" onAction="#calrbChicken" text="Rice and Chicken (M21.70)" />
+            <RadioButton fx:id="rbMarcaron" layoutX="26.0" layoutY="120.0" mnemonicParsing="false" onAction="#calrbMarcaron" text="Marcaron and Beef (M30.50)" />
+            <Label layoutX="31.0" layoutY="223.0" text="Choose Drink" />
+            <Button fx:id="totalAmountBtn" layoutX="20.0" layoutY="352.0" mnemonicParsing="false" onAction="#calTotalAmount" text="Total Amount" />
+            <Button fx:id="changeButton" layoutX="122.0" layoutY="352.0" mnemonicParsing="false" onAction="#change" text="Change" />
+            <Button fx:id="resetButton" layoutX="190.0" layoutY="352.0" mnemonicParsing="false" onAction="#reset" text="Reset" />
+             <MenuButton layoutX="114.0" layoutY="219.0" mnemonicParsing="false" text="Wine">
+                 <items>
+                     <MenuItem mnemonicParsing="false" text="Riesling (M123)" onAction="#selectDrink"/>
+                     <MenuItem mnemonicParsing="false" text="Malbec (M109)" onAction="#selectDrink"/>
+                 </items>
+             </MenuButton>
+            <ImageView fitHeight="38.0" fitWidth="58.0" layoutX="221.0" layoutY="41.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/rice%20and%20beef.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="38.0" fitWidth="58.0" layoutX="221.0" layoutY="117.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/Macaroni%20and%20beef.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="38.0" fitWidth="58.0" layoutX="221.0" layoutY="79.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/rice%20and%20chicken.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </left>
+   <right>
+      <AnchorPane prefHeight="400.0" prefWidth="295.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="14.0" layoutY="24.0" text="DESSERT">
+               <font>
+                  <Font name="System Bold Italic" size="13.0" />
+               </font>
+            </Label>
+            <Rectangle arcHeight="5.0" arcWidth="5.0" height="111.0" layoutX="14.0" layoutY="43.0" opacity="0.09" stroke="BLACK" strokeType="INSIDE" width="260.0" />
+            <RadioButton fx:id="rbCustard" layoutX="25.0" layoutY="51.0" mnemonicParsing="false" onAction="#calrbCustard" text="Custard and Jelly (M16.60)" />
+            <RadioButton fx:id="rbChocolate" layoutX="25.0" layoutY="81.0" mnemonicParsing="false" onAction="#calrbChocolate" text="Chocolate Cake Slice (M24.00)" />
+            <RadioButton fx:id="rbCupcakes" layoutX="25.0" layoutY="116.0" mnemonicParsing="false" onAction="#calrbCupcake" text="Cupcakes (M35.50)" />
+            <Label layoutX="14.0" layoutY="191.0" text="TOTAL AMOUNT" />
+            <Label layoutX="12.0" layoutY="229.0" text="AMOUNT TENDERED" />
+            <Label layoutX="14.0" layoutY="275.0" text="CHANGE" />
+            <TextField fx:id="totalAmount" layoutX="125.0" layoutY="188.0" />
+            <TextField fx:id="amountTendered" layoutX="125.0" layoutY="225.0" />
+            <TextField fx:id="change" layoutX="125.0" layoutY="271.0" />
+            <Button fx:id="exitButton" layoutX="25.0" layoutY="352.0" mnemonicParsing="false" onAction="#exit" text="Exit" />
+            <ImageView fitHeight="38.0" fitWidth="58.0" layoutX="216.0" layoutY="41.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/Custard%20and%20jelly.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="38.0" fitWidth="58.0" layoutX="216.0" layoutY="79.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/Chocolate.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="38.0" fitWidth="58.0" layoutX="216.0" layoutY="114.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/cupcake.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </right>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</BorderPane>
